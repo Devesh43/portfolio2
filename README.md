@@ -1,30 +1,16 @@
-# Portfolio code structure
+#  Devesh Absurdist
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+> “Logs never lie. Humans do. In this world built on deception, the one who reads the logs writes the truth.”
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/rakeshdevesh43-gmailcoms-projects/v0-portfolio-code-structure)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/utCsw7yAr4C)
+Welcome to my **Cybersecurity Terminal Portfolio**, a live simulation of my digital identity.  
+Every line of code, every flicker of green, mirrors my fascination with **forensics, AI systems, and the absurd beauty of logic**.
 
-## Overview
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
 
-## Deployment
+## 🧩 Author
 
-Your project is live at:
+**Devesh**  
+Cybersecurity, Web Development & Machine Learning Enthusiast  
+📧 [rakeshdevesh43@gmail.com](mailto:rakeshdevesh43@gmail.com)  
+🌐 [LinkedIn](https://linkedin.com/in/devesh2005) | [GitHub](https://github.com/Devesh43)
 
-**[https://vercel.com/rakeshdevesh43-gmailcoms-projects/v0-portfolio-code-structure](https://vercel.com/rakeshdevesh43-gmailcoms-projects/v0-portfolio-code-structure)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/utCsw7yAr4C](https://v0.app/chat/utCsw7yAr4C)**
-
-## How It Works
-
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
